@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Ignacio Quijano — Desarrollador de Software Junior</title>
+  <meta name="description" content="Currículum vitae de Ignacio Quijano, desarrollador de software junior." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/cv.css" />
+</head>
+<body>
+  <!-- Barra solo visible en pantalla (no se imprime) -->
+  <div class="toolbar">
+    <a href="index.html">← Volver al portfolio</a>
+    <div>
+      <button type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+      <a class="primary" href="assets/docs/CV-Ignacio-Quijano.pdf" download>Descargar PDF</a>
+    </div>
+  </div>
+
+  <!-- Hoja A4: el contenido lo completa assets/js/cv.js desde data.js -->
+  <main class="sheet" id="cv" aria-label="Currículum vitae"></main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cv.js"></script>
+</body>
+</html>
