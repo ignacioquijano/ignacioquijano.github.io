@@ -18,7 +18,7 @@
 const CV = {
   /* ---------- Identidad ---------- */
   nombre: "Ignacio Quijano",
-  titulo: "Desarrollador de Software Junior",
+  titulo: "Desarrollador de Software",
   especialidad: "C# · SQL Server · React · Flutter",
   frase: "Desarrollo sistemas de gestión, soluciones web y apps móviles que resuelven problemas reales de negocio.",
   ubicacion: "Glew, Buenos Aires, Argentina",
@@ -65,7 +65,7 @@ const CV = {
   // ↑ REVISAR: podés aclarar "estudiante avanzado de..." o "Técnico Superior en..." según tu situación.
 
   objetivos: [
-    "Incorporarme a un equipo de desarrollo de software como desarrollador junior.",
+    "Incorporarme a un equipo de desarrollo de software como desarrollador.",
     "Trabajar con buenas prácticas, control de versiones y revisión de código.",
     "Seguir profundizando en .NET, React, Flutter y servicios en la nube.",
   ],

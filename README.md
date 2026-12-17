@@ -161,7 +161,7 @@ El formulario ya incluye validación de campos y un campo oculto anti-spam.
 - Hacé commits con mensajes descriptivos y frecuentes: los reclutadores técnicos miran la actividad.
 
 ### LinkedIn
-- **Titular:** `Desarrollador de Software Junior | C# · SQL Server · Desarrollo Web`.
+- **Titular:** `Desarrollador de Software | C# · SQL Server · Desarrollo Web`.
 - **Acerca de:** podés reutilizar el texto de *Perfil profesional* del CV.
 - **Destacados:** agregá el link al portfolio y el PDF del CV.
 - **Proyectos:** cargá los mismos 4 proyectos, con links a GitHub.
