@@ -225,7 +225,7 @@ const CV = {
       tecnologias: ["React", "Vite", "Tailwind CSS", "Firebase"],
       imagen: "assets/img/proyectos/myn-tech.png",
       github: "https://github.com/ignacioquijano/myn_tech_web_official",
-      demo: "https://myntechwebofficial.vercel.app",
+      demo: "", // oculto a pedido; para volver a mostrarlo: "https://myntechwebofficial.vercel.app"
     },
     {
       nombre: "MYN Tech — Control de ventas, cuotas y garantías",
